@@ -1,18 +1,21 @@
 ## Shaikh Akram
-*Software Engineer*
+*Software Engineer · Full-Stack & AI/ML Developer*
 
-B.Tech Computer Science student with a foundation in full-stack web development, computer vision, and AI data annotation. Experienced in building and deploying web and computer-vision applications, and currently expanding into Python backend development and AI-powered applications.
+B.Tech Computer Science student (2027) engineering production-ready full-stack web applications and real-time computer vision & AI systems. Focused on scalable backend APIs, modern React/Next.js interfaces, containerized deployments, and applied deep learning—bringing hands-on industry experience in AI data annotation and QA/QM pipelines.
 
-**Languages** `JavaScript` `Python` `SQL` `HTML5` `CSS3`
+[Portfolio](https://shaikh-akram-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/akram-x207) · [Email](mailto:shaikhakram.tech@gmail.com)
 
-**Frontend** `React.js` `Next.js` `Tailwind CSS` `Bootstrap` `Radix UI`
+### Tech Stack
+**Languages** `Python` `TypeScript` `JavaScript` `SQL` `HTML5` `CSS3`
 
-**Backend** `Node.js` `Express.js` `REST APIs` `NextAuth.js`
+**Frontend** `React` `Next.js` `Vite` `Tailwind CSS` `Radix UI` `Recharts` `Bootstrap`
 
-**Databases** `PostgreSQL` `MongoDB` `Supabase` `Mongoose`
+**Backend & APIs** `FastAPI` `Node.js` `Express.js` `REST APIs` `Pydantic` `Uvicorn` `NextAuth.js` `JWT`
 
-**AI / ML** `YOLO` `YOLOv11` `OpenCV` `Streamlit`
+**Databases & ORMs** `PostgreSQL` `MongoDB` `SQLite` `Supabase` `SQLAlchemy` `Mongoose`
 
-**Tools** `Git` `GitHub` `Vercel`
+**AI / ML & Computer Vision** `PyTorch` `YOLOv8` `YOLOv11` `MediaPipe` `OpenCV` `Ultralytics` `NumPy` `Streamlit` `NLP`
 
-**Currently Exploring** `Python Backend` `AI-Powered Applications` `Computer Vision`
+**DevOps & Tools** `Docker` `Git` `GitHub Actions` `CI/CD` `Vercel` `Render` `Streamlit Cloud`
+
+**Currently Exploring** `Generative AI` `LLMs` `RAG` `AI Agents` `System Design`
