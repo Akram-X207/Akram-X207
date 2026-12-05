@@ -3,8 +3,6 @@
 
 B.Tech Computer Science student (2027) engineering production-ready full-stack web applications and real-time computer vision & AI systems. Focused on scalable backend APIs, modern React/Next.js interfaces, containerized deployments, and applied deep learning—bringing hands-on industry experience in AI data annotation and QA/QM pipelines.
 
-[Portfolio](https://shaikh-akram-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/akram-x207) · [Email](mailto:shaikhakram.tech@gmail.com)
-
 ### Tech Stack
 **Languages** `Python` `TypeScript` `JavaScript` `SQL` `HTML5` `CSS3`
 
